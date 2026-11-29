@@ -40,7 +40,8 @@ JSONL, одна строка на фотографию:
 
 ## Выход
 
-Сохранённый прогон: [предварительный лидерборд](models/results/raw/leaderboard.csv) и предсказания в `models/results/raw/`.
+Сохранённый прогон: [метрики по golden set](models/results/golden/leaderboard.csv),
+предсказания в `models/results/raw/`.
 
 Результаты находятся в `models/artifacts/runs/raw/` (для проверенной разметки — `golden/`):
 
@@ -72,7 +73,8 @@ python3 -m models.rescore --sources bbox/final.jsonl \
 
 ID и источники фотографий должны совпадать с исходным набором; порядок строк может отличаться.
 
-Результат: [итоговый лидерборд](models/results/raw/leaderboard.csv)
+Результат: [итоговый лидерборд по golden set](models/results/golden/leaderboard.csv).
+`models/results/raw/leaderboard.csv` содержит предварительную оценку до review.
 
 ## bbox: рамки вокруг бабочек
 
