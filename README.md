@@ -2,6 +2,12 @@
 
 Сравнение Grounding DINO tiny, OWLv2 base и Qwen3-VL-2B-Instruct для поиска бабочек на фотографиях.
 
+## Датасет
+
+- [`dataset_inaturalist.tsv`](dataset_inaturalist.tsv) — исходный список из 400 фото iNaturalist с лицензией CC0: ID, ссылки на фото и наблюдение, автор, таксон, группа выборки, визуальные признаки
+- [`bbox/bbox_final_400.tsv`](bbox/bbox_final_400.tsv) — golden set: итоговые рамки или то, что бабочек нет, для всех 400 фото после review и переразметки, колонка `source` показывает происхождение ответа
+- [`bbox/final.jsonl`](bbox/final.jsonl) — тот же golden set в формате для моделей
+
 ## Запуск
 
 Требуются Linux amd64, NVIDIA GPU, Docker и NVIDIA Container Toolkit.
